@@ -2,17 +2,12 @@
 
 <details open=true><summary>:package: Image Reference</strong> <code>infotechsoft/java:8</code></summary>
 <table>
-<tr><td>digest</td><td><code>sha256:b21abee702f7bcf7e1ccefaac0ffe23a4473486622a7cf802a79b143dc6e8f0e</code></td><tr><tr><td>vulnerabilities</td><td><img alt=critical: 0 src=https://img.shields.io/badge/critical-0-lightgrey/> <img alt=high: 0 src=https://img.shields.io/badge/high-0-lightgrey/> <img alt=medium: 0 src=https://img.shields.io/badge/medium-0-lightgrey/> <img alt=low: 0 src=https://img.shields.io/badge/low-0-lightgrey/> <!-- unspecified: 0 --></td></tr>
+<tr><td>digest</td><td><code>sha256:77ab91c4697a643d8e85591d60da2dcfb4e51530925d9d2e50d9a5bdf0ae47f7</code></td><tr><tr><td>vulnerabilities</td><td><img alt=critical: 0 src=https://img.shields.io/badge/critical-0-lightgrey/> <img alt=high: 0 src=https://img.shields.io/badge/high-0-lightgrey/> <img alt=medium: 0 src=https://img.shields.io/badge/medium-0-lightgrey/> <img alt=low: 0 src=https://img.shields.io/badge/low-0-lightgrey/> <!-- unspecified: 0 --></td></tr>
 <tr><td>platform</td><td>linux/amd64</td></tr>
-<tr><td>size</td><td>186 MB</td></tr>
-<tr><td>packages</td><td>187</td></tr>
+<tr><td>size</td><td>135 MB</td></tr>
+<tr><td>packages</td><td>186</td></tr>
 </table>
-</details>
-<details><summary>:package: Base Image</strong> <code>rockylinux/rockylinux:10</code></summary>
-<table></td></tr>
-<tr><td>digest</td><td><code>sha256:b86cb4305db4c29abb1e3a1257fefccc184b5e4a94378e02844b340845ef9460</code></td></tr>
-<tr><td>vulnerabilities</td><td><img alt=critical: 0 src=https://img.shields.io/badge/critical-0-lightgrey/> <img alt=high: 0 src=https://img.shields.io/badge/high-0-lightgrey/> <img alt=medium: 0 src=https://img.shields.io/badge/medium-0-lightgrey/> <img alt=low: 0 src=https://img.shields.io/badge/low-0-lightgrey/> <!-- unspecified: 0 --></td></tr>
-</table>
+</details></table>
 </details>
 
 <table></table>
